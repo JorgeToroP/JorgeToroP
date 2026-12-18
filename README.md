@@ -8,7 +8,7 @@
 
 ### 👋 Sobre mí
 
-Estudio 2º de **Desarrollo de Aplicaciones Web (DAW)** en UNIR y soy **Técnico en Sistemas Microinformáticos y Redes**. Antes de dedicarme al desarrollo trabajé casi 8 años en logística y entornos automatizados, y de ahí me llevo la costumbre de seguir procesos claros, trabajar en equipo y resolver incidencias bajo presión.
+Estudio 2º de Desarrollo de Aplicaciones Web (DAW) en UNIR y soy Técnico en Sistemas Microinformáticos y Redes. Antes de dedicarme al desarrollo trabajé casi 8 años como mozo de almacén en un almacén robotizado. De esa etapa me llevo la constancia, el trabajo en equipo y saber mantener la calma cuando algo falla.
 
 - 🔭 Ahora mismo: desarrollando el backend de **MDA Conecta**, mi proyecto final en equipo
 - 🌱 Aprendiendo: Spring Security + JWT y Angular
