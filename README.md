@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 ¡Hola! Soy Jorge Toro Pineda, estudiante de 2º año del Grado Superior en Desarrollo de Aplicaciones Web (DAW) en UNIR y Técnico en Sistemas Microinformáticos y Redes.<br><br>Tras casi 8 años trabajando en logística y entornos automatizados, di el salto al desarrollo de software. Me enfoco en construir aplicaciones web completas, entender cómo funciona cada capa por dentro y aprender picando código.<br><br>- 🔭 Actualmente desarrollando proyectos **full-stack** con **Java (Spring Boot)** y **Angular**.<br>- 🌱 Reforzando conocimientos en **APIs REST**, bases de datos relacionales (**MySQL/MariaDB**), administración de servidores **Linux** y buenas prácticas de código.<br>- ⚡ Dato extra: me gusta resolver problemas paso a paso, sin atajos, y aplicar esa misma disciplina fuera de la pantalla.
 
 
