@@ -1,61 +1,34 @@
-## ¡Hola! Soy Jorge Toro Pineda 👋
-
-Estudiante de 2º año del Grado Superior en Desarrollo de Aplicaciones Web (DAW) en UNIR y Técnico en Sistemas Microinformáticos y Redes.
-
-Tras casi 8 años trabajando en logística y entornos automatizados, di el salto al desarrollo de software. Me enfoco en construir aplicaciones web completas, entender cómo funciona cada capa por dentro y aprender picando código.
-
-- 🔭 Actualmente desarrollando proyectos **full-stack** con **Java (Spring Boot)** y **Angular**.
-- 🌱 Reforzando conocimientos en **APIs REST**, bases de datos relacionales (**MySQL/MariaDB**), administración de servidores **Linux** y buenas prácticas de código.
-- ⚡ Dato extra: me gusta resolver problemas paso a paso, sin atajos, y aplicar esa misma disciplina fuera de la pantalla.
-
----
-
-## 🛠️ Tech Stack
-
-**Lenguajes**
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-
-**Frameworks & Servidores**
-![Spring](https://img.shields.io/badge/Spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Apache Tomcat](https://img.shields.io/badge/Apache%20Tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black)
-![Apache](https://img.shields.io/badge/Apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-
-**Bases de Datos & Herramientas**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
 <div align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=JorgeToroP&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=JorgeToroP&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Jorge%20Toro%20Pineda&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Estudiante%20de%20Desarrollo%20de%20Aplicaciones%20Web&descAlignY=58&descSize=18" width="100%" alt="Jorge Toro Pineda"/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2C9AB7&center=true&vCenter=true&width=520&lines=Java+%2B+Spring+Boot+%2B+MySQL;API+REST+con+Spring+Data+JPA;Angular+%2B+JavaScript+%2B+Linux" alt="Typing SVG" /></a>
+
 </div>
 
 <br/>
 
-<div align="center">
-  <img height="170" src="https://streak-stats.demolab.com/?user=JorgeToroP&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-contributor-stats.vercel.app/api?username=JorgeToroP&limit=5&theme=tokyonight&hide_border=true&combine_all_yearly_contributions=true" />
-</div>
+### Sobre mí
 
----
+Estudio 2º de **Desarrollo de Aplicaciones Web (DAW)** en UNIR y soy **Técnico en Sistemas Microinformáticos y Redes**. Tras casi 8 años trabajando en logística y entornos automatizados, di el salto al desarrollo de software.
 
-## 📫 Contacto
+Me enfoco en construir aplicaciones web completas: backend con **Java**, **Spring Boot** y **MySQL/MariaDB**, frontend con **Angular**, **JavaScript**, **HTML y CSS**, además de administración de servidores **Linux**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jorgetoropi)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jorgetorop@outlook.com)
+<br/>
+
+### Tecnologías
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,mysql,angular,js,ts,html,css,python,bash,linux,git,github,postman,vscode&theme=dark" alt="Tecnologías" />
+</p>
+
+<br/>
+
+### Proyectos destacados
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/JorgeToroP/01_Gestion_Excursiones">01_Gestion_Excursiones</a></h4>
+      <p>API REST desarrollada con Spring Boot para la gestión de excursiones con operaciones CRUD completas. Pruebas y documentación de endpoints verificadas con Postman y Swagger.</p>
+      <img src="
