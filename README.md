@@ -1,95 +1,95 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,50:f0f4f8,100:e2e8f0&height=190&section=header&text=Jorge%20Toro%20Pineda&fontSize=46&fontColor=0f172a&animation=fadeIn&fontAlignY=36&desc=Estudiante%20de%20Desarrollo%20de%20Aplicaciones%20Web&descAlignY=58&descSize=18" width="100%" alt="Jorge Toro Pineda"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2C9AB7&height=190&section=header&text=Jorge%20Toro%20Pineda&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Desarrollador%20Full%20Stack%20Junior%20%C2%B7%20Java%20%2B%20Angular&descAlignY=58&descSize=18" width="100%" alt="Jorge Toro Pineda"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2C9AB7&center=true&vCenter=true&width=520&lines=Java+%2B+Spring+Boot+%2B+MySQL;API+REST+con+Spring+Data+JPA;Angular+%2B+JavaScript+%2B+Linux" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2C9AB7&center=true&vCenter=true&width=520&lines=Java+%2B+Spring+Boot+%2B+MySQL;API+REST+con+Spring+Data+JPA;Angular+%2B+TypeScript;Administraci%C3%B3n+de+servidores+Linux" alt="Typing SVG" /></a>
 
 </div>
 
-<br/>
+### 👋 Sobre mí
 
-### Sobre mí
+Estudio 2º de **Desarrollo de Aplicaciones Web (DAW)** en UNIR y soy **Técnico en Sistemas Microinformáticos y Redes**. Antes de dedicarme al desarrollo trabajé casi 8 años en logística y entornos automatizados, y de ahí me llevo la costumbre de trabajar con procesos claros, el trabajo en equipo y la resolución de incidencias bajo presión.
 
-Estudio 2º de **Desarrollo de Aplicaciones Web (DAW)** en UNIR y soy **Técnico en Sistemas Microinformáticos y Redes**. Tras casi 8 años trabajando en logística y entornos automatizados, di el salto al desarrollo de software.
+- 🔭 Ahora mismo: desarrollando el backend de **MDA Conecta**, mi proyecto final en equipo
+- 🌱 Aprendiendo:  Spring Security + JWT, , Angular.
+- 🎯 Busco: <!-- p. ej. prácticas / primer empleo como desarrollador backend o full stack -->
+- 📍 <!-- Ciudad, España · disponibilidad (remoto / presencial) -->
 
-Me enfoco en construir aplicaciones web completas: backend con **Java**, **Spring Boot** y **MySQL/MariaDB**, frontend con **Angular**, **JavaScript**, **HTML y CSS**, además de administración de servidores **Linux**.
+### 🛠️ Tecnologías
 
-<br/>
+**Backend**  
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-404d59?style=flat-square&logo=express&logoColor=white"/>
 
-### Tecnologías
+**Frontend**  
+<img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python"/>
-  <img src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Bash_Script-%23121011.svg?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash Script"/>
-  <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/Azure-%230072C6.svg?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure"/>
-  <img src="https://img.shields.io/badge/Angular-%23DD0031.svg?style=flat-square&logo=angular&logoColor=white" alt="Angular"/>
-  <img src="https://img.shields.io/badge/Angular.js-%23E23237.svg?style=flat-square&logo=angularjs&logoColor=white" alt="Angular.js"/>
-  <img src="https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
-  <img src="https://img.shields.io/badge/Express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=%2361DAFB" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/NodeJS-6DA55F?style=flat-square&logo=node.js&logoColor=white" alt="NodeJS"/>
-  <img src="https://img.shields.io/badge/Spring-%236DB33F.svg?style=flat-square&logo=spring&logoColor=white" alt="Spring"/>
-  <img src="https://img.shields.io/badge/Apache-%23D42029.svg?style=flat-square&logo=apache&logoColor=white" alt="Apache"/>
-  <img src="https://img.shields.io/badge/Apache_Tomcat-%23F8DC75.svg?style=flat-square&logo=apache-tomcat&logoColor=black" alt="Apache Tomcat"/>
-  <img src="https://img.shields.io/badge/Nginx-%23009639.svg?style=flat-square&logo=nginx&logoColor=white" alt="Nginx"/>
-  <img src="https://img.shields.io/badge/Apache_Maven-C71A36?style=flat-square&logo=Apache%20Maven&logoColor=white" alt="Apache Maven"/>
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1.svg?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white" alt="Canva"/>
-  <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman"/>
-  <img src="https://img.shields.io/badge/Steam-%23000000.svg?style=flat-square&logo=steam&logoColor=white" alt="Steam"/>
-</p>
+**Bases de datos**  
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white"/>
 
-<br/>
+**Sistemas y despliegue**  
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/>
 
-### Proyectos destacados
+**Herramientas**  
+<img src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Tools-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
+
+### 🚀 Proyectos destacados
 
 <table>
   <tr>
-    <td valign="top">
-      <h4><a href="https://github.com/JorgeToroP">MDA Conecta</a></h4>
-      <p>Plataforma web centralizada diseñada para modernizar la gestión de la iglesia Misión de Avivamiento en Vitoria. Permite la administración de 11 ministerios, calendarios, eventos, gestión de aforos y un módulo de tienda, con una estética editorial y minimalista.</p>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+    <td valign="top" width="50%">
+      <h4><a href="https://github.com/JorgeToroP/REPO-MDA-CONECTA">MDA Conecta</a></h4>
+      <p>Plataforma web para modernizar la gestión de la iglesia Misión de Avivamiento (Vitoria): 11 ministerios, calendario de eventos, control de aforos y tienda.</p>
+      <p><b>Mi papel:</b> backend con Spring Boot (API REST, entidades JPA, <!-- completar: seguridad, endpoints concretos… -->). Proyecto final DAW en equipo.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+      </p>
+      <!-- <a href="URL-DEMO">🔗 Demo</a> · <a href="URL-REPO">📂 Código</a> -->
+    </td>
+    <td valign="top" width="50%">
+      <h4><a href="https://github.com/JorgeToroP/OTRO-REPO">Nombre del proyecto 2</a></h4>
+      <p><!-- Una frase: qué problema resuelve. Ej.: API REST de gestión de reservas con validación, paginación y documentación Swagger. --></p>
+      <p><b>Destacable:</b> <!-- algo técnico concreto: tests, Docker, despliegue en Linux… --></p>
+      <p>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+      </p>
     </td>
   </tr>
 </table>
 
-<br/>
-
-### Actividad y Estadísticas
+### 📊 Estadísticas
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JorgeToroP&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&title_color=2C9AB7&icon_color=2C9AB7&text_color=8b949e&locale=es" alt="Estadísticas"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JorgeToroP&layout=compact&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&title_color=2C9AB7&text_color=8b949e&locale=es" alt="Lenguajes"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JorgeToroP&layout=compact&theme=transparent&hide_border=true&title_color=2C9AB7&text_color=8b949e&locale=es" alt="Lenguajes más usados"/>
+  <img height="160" src="https://streak-stats.demolab.com/?user=JorgeToroP&theme=transparent&hide_border=true&ring=2C9AB7&fire=2C9AB7&currStreakLabel=2C9AB7&sideLabels=8b949e&dates=8b949e&currStreakNum=2C9AB7&sideNums=8b949e&locale=es" alt="Racha"/>
 </div>
 
-<br/>
-
-<div align="center">
-  <img height="165" src="https://streak-stats.demolab.com/?user=JorgeToroP&theme=transparent&hide_border=true&ring=2C9AB7&fire=2C9AB7&currStreakLabel=2C9AB7&sideLabels=8b949e&dates=8b949e&currStreakNum=2C9AB7&sideNums=8b949e" alt="Racha"/>
-  <img height="165" src="https://github-contributor-stats.vercel.app/api?username=JorgeToroP&limit=5&theme=transparent&hide_border=true&combine_all_yearly_contributions=true&title_color=2C9AB7&text_color=8b949e" alt="Top Repos"/>
-</div>
-
-<br/>
-
-### Contacto
+### 📫 Contacto
 
 <p align="left">
-  <a href="https://linkedin.com/in/jorgetoropi"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:jorgetorop@outlook.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://linkedin.com/in/jorgetoropi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:jorgetorop@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email"/></a>
+  <!-- <a href="URL-CV-PDF"><img src="https://img.shields.io/badge/CV-2C9AB7?style=flat-square&logo=readdotcv&logoColor=white" alt="CV"/></a> -->
 </p>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e2e8f0,50:f0f4f8,100:ffffff&height=100&section=footer" width="100%"/>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C9AB7,100:0f172a&height=100&section=footer" width="100%"/>
