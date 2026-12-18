@@ -1,3 +1,14 @@
+<div align="center">
+  <p>Visitor count</p>
+  <img src="https://profile-counter.glitch.me/JorgeToroP/count.svg"/>
+  <br/>
+</div>
+<div>
+  <img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&bg_color=212121&color=ffffff&line=404db0&point=ffcd42&area=true&hide_border=true"/>
+</div>
+
 # About Me:
 ¡Hola! Soy Jorge Toro Pineda, estudiante de 2º año del Grado Superior en Desarrollo de Aplicaciones Web (DAW) en UNIR y Técnico en Sistemas Microinformáticos y Redes.<br><br>Tras casi 8 años trabajando en logística y entornos automatizados, di el salto al desarrollo de software. Me enfoco en construir aplicaciones web completas, entender cómo funciona cada capa por dentro y aprender picando código.<br><br>- 🔭 Actualmente desarrollando proyectos **full-stack** con **Java (Spring Boot)** y **Angular**.<br>- 🌱 Reforzando conocimientos en **APIs REST**, bases de datos relacionales (**MySQL/MariaDB**), administración de servidores **Linux** y buenas prácticas de código.<br>- ⚡ Dato extra: me gusta resolver problemas paso a paso, sin atajos, y aplicar esa misma disciplina fuera de la pantalla.
 
