@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2C9AB7&height=190&section=header&text=Jorge%20Toro%20Pineda&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Desarrollador%20Full%20Stack%20Junior%20%C2%B7%20Java%20%2B%20Angular&descAlignY=58&descSize=18" width="100%" alt="Jorge Toro Pineda"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2C9AB7&height=190&section=header&text=Jorge%20Toro%20Pineda&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Desarrollador%20Web%20%C2%B7%20Java%20%2B%20Angular&descAlignY=58&descSize=18" width="100%" alt="Jorge Toro Pineda"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2C9AB7&center=true&vCenter=true&width=520&lines=Java+%2B+Spring+Boot+%2B+MySQL;API+REST+con+Spring+Data+JPA;Angular+%2B+TypeScript;Administraci%C3%B3n+de+servidores+Linux" alt="Typing SVG" /></a>
 
@@ -11,7 +11,7 @@
 Estudio 2º de **Desarrollo de Aplicaciones Web (DAW)** en UNIR y soy **Técnico en Sistemas Microinformáticos y Redes**. Antes de dedicarme al desarrollo trabajé casi 8 años en logística y entornos automatizados, y de ahí me llevo la costumbre de seguir procesos claros, trabajar en equipo y resolver incidencias bajo presión.
 
 - 🔭 Ahora mismo: desarrollando el backend de **MDA Conecta**, mi proyecto final en equipo
-- 🌱 Aprendiendo: Spring Security + JWT y Angular 
+- 🌱 Aprendiendo: Spring Security + JWT y Angular
 
 
 ### 🛠️ Tecnologías
@@ -64,7 +64,7 @@ Estudio 2º de **Desarrollo de Aplicaciones Web (DAW)** en UNIR y soy **Técnico
       </p>
       <!-- <a href="URL-DEMO">🔗 Demo</a> · <a href="URL-REPO">📂 Código</a> -->
     </td>
-    <!-- Proyecto 2: -->
+    <!-- Proyecto 2: añadir aquí otro <td> cuando esté listo -->
   </tr>
 </table>
 
