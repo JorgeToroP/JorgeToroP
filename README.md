@@ -8,12 +8,11 @@
 
 ### 👋 Sobre mí
 
-Estudio 2º de **Desarrollo de Aplicaciones Web (DAW)** en UNIR y soy **Técnico en Sistemas Microinformáticos y Redes**. Antes de dedicarme al desarrollo trabajé casi 8 años en logística y entornos automatizados, y de ahí me llevo la costumbre de trabajar con procesos claros, el trabajo en equipo y la resolución de incidencias bajo presión.
+Estudio 2º de **Desarrollo de Aplicaciones Web (DAW)** en UNIR y soy **Técnico en Sistemas Microinformáticos y Redes**. Antes de dedicarme al desarrollo trabajé casi 8 años en logística y entornos automatizados, y de ahí me llevo la costumbre de seguir procesos claros, trabajar en equipo y resolver incidencias bajo presión.
 
 - 🔭 Ahora mismo: desarrollando el backend de **MDA Conecta**, mi proyecto final en equipo
-- 🌱 Aprendiendo:  Spring Security + JWT, , Angular.
-- 🎯 Busco: <!-- p. ej. prácticas / primer empleo como desarrollador backend o full stack -->
-- 📍 <!-- Ciudad, España · disponibilidad (remoto / presencial) -->
+- 🌱 Aprendiendo: Spring Security + JWT y Angular 
+
 
 ### 🛠️ Tecnologías
 
@@ -54,10 +53,10 @@ Estudio 2º de **Desarrollo de Aplicaciones Web (DAW)** en UNIR y soy **Técnico
 
 <table>
   <tr>
-    <td valign="top" width="50%">
-      <h4><a href="https://github.com/JorgeToroP/REPO-MDA-CONECTA">MDA Conecta</a></h4>
+    <td valign="top">
+      <h4><a href="https://github.com/lauramedina-m/mda-conecta">MDA Conecta</a></h4>
       <p>Plataforma web para modernizar la gestión de la iglesia Misión de Avivamiento (Vitoria): 11 ministerios, calendario de eventos, control de aforos y tienda.</p>
-      <p><b>Mi papel:</b> backend con Spring Boot (API REST, entidades JPA, <!-- completar: seguridad, endpoints concretos… -->). Proyecto final DAW en equipo.</p>
+      <p><b>Mi papel:</b> backend con Spring Boot (API REST y entidades JPA). Proyecto final DAW en equipo.</p>
       <p>
         <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
         <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
@@ -65,15 +64,7 @@ Estudio 2º de **Desarrollo de Aplicaciones Web (DAW)** en UNIR y soy **Técnico
       </p>
       <!-- <a href="URL-DEMO">🔗 Demo</a> · <a href="URL-REPO">📂 Código</a> -->
     </td>
-    <td valign="top" width="50%">
-      <h4><a href="https://github.com/JorgeToroP/OTRO-REPO">Nombre del proyecto 2</a></h4>
-      <p><!-- Una frase: qué problema resuelve. Ej.: API REST de gestión de reservas con validación, paginación y documentación Swagger. --></p>
-      <p><b>Destacable:</b> <!-- algo técnico concreto: tests, Docker, despliegue en Linux… --></p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-      </p>
-    </td>
+    <!-- Proyecto 2: -->
   </tr>
 </table>
 
@@ -89,7 +80,6 @@ Estudio 2º de **Desarrollo de Aplicaciones Web (DAW)** en UNIR y soy **Técnico
 <p align="left">
   <a href="https://linkedin.com/in/jorgetoropi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:jorgetorop@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email"/></a>
-  <!-- <a href="URL-CV-PDF"><img src="https://img.shields.io/badge/CV-2C9AB7?style=flat-square&logo=readdotcv&logoColor=white" alt="CV"/></a> -->
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C9AB7,100:0f172a&height=100&section=footer" width="100%"/>
